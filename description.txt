@@ -1,0 +1,16 @@
+This is Mental Disorders Dashboard
+-It uses 3 csv files: 1.Dataset_with_Anxiety_and_depression.csv
+                      2.eating_disorder.csv 
+                      3.psychosis_disorder.csv
+
+-cleaned_datasets folder contains cleaned Dataset
+-tabs folder contains various tabs used in the project 
+-app.py is main file of the project
+
+
+HOW TO RUN THE PROJECT?
+
+1.CHECK WHETHER YOU HAVE ALL REQUIREMENTS SPECIFIED IN REQUIREMENTS.TXT FILE.
+2.OPEN VS CODE TERMINAL
+3.TYPE :  streamlit run ./app.py
+4.THEN YOU WILL BE DIRECTED TO THE PROJECT
